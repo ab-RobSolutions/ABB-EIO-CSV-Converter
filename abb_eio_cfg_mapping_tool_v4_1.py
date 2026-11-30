@@ -404,7 +404,8 @@ def ask_output_path(selected_device, config, suffix=".csv"):
     safe_device = safe_filename(selected_device)
     default_name = f"mapping_{safe_device}_{timestamp}{suffix}"
 
-    configured_output = clean(config.get("OUTPUT_PATH"))
+    #configured_output = clean(config.get("OUTPUT_PATH"))
+    configured_output = os.path.expandvars(config.get("OUTPUT_PATH"))
 
     if configured_output:
         output_dir = Path(configured_output)
