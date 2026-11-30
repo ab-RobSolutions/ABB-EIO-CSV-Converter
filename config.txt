@@ -1,0 +1,8 @@
+# ABB EIO Mapping Tool - Beispielconfig
+# Diese Datei liegt neben der EXE.
+
+# Standardordner fuer die erzeugte CSV-Datei
+OUTPUT_PATH=C:\Users\<USERNAME>\Documents\ABB\EA_Mapping
+
+# True = Zeitstempel an Dateinamen anhaengen
+ADD_TIMESTAMP=True
