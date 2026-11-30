@@ -55,6 +55,8 @@ The application is intended for ABB RobotWare systems using the `EIO.cfg` config
 
 Compatibility may vary depending on the RobotWare version and I/O configuration.
 
+It has been tested with RobotWare 5 and 6 EIO.cfg files. RobotWare 7 & 8 compatibility isn't guaranteed.
+
 ## Use Cases
 
 - Industrial automation
