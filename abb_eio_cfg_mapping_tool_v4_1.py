@@ -21,6 +21,7 @@ import re
 import sys
 from pathlib import Path
 from datetime import datetime
+import openpyxl
 
 VERSION = "4.1"
 SUPPORTED_TYPES = {"DI", "DO", "GI", "GO", "AI", "AO"}
